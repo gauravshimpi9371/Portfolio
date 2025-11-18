@@ -8,41 +8,487 @@
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <section>
-        <h1 class="logo">Portfolio</h1>
-       <nav>
+    <h1 class="logo">Portfolio</h1>
+    
+    <nav>
         <div class="item Home">
             <span>Home</span>
-            <a href="index.html" class="abo"><i class="bi bi-house"></i></a>
+            <a href="#home" class="abo"><i class="bi bi-house"></i></a>
         </div>
         <div class="item About">
-            <span>About </span>
-            <a href="about.html" class="abo"><i class="bi bi-info-circle"></i></a>
+            <span>About</span>
+            <a href="#about" class="abo"><i class="bi bi-info-circle"></i></a>
+        </div>
+        <div class="item Skills">
+            <span>Skills</span>
+            <a href="#skills" class="abo"><i class="bi bi-code-slash"></i></a>
         </div>
         <div class="item Service">
             <span>Service</span>
-            <a href="service.html" class="abo"><i class="bi bi-gear-fill"></i></a>
-        </div>
-        <div class="item Skill">
-            <span>Skill</span>
-           <a href="skill.html" class="abo"> <i class="bi bi-code-slash"></i></a>
+            <a href="#services" class="abo"><i class="bi bi-gear-fill"></i></a>
         </div>
         <div class="item Contact">
             <span>Contact</span>
-            <a href="contact.html" class="abo"><i class="bi bi-telephone"></i></a>
+            <a href="#contact" class="abo"><i class="bi bi-telephone"></i></a>
         </div>
-       </nav> 
-       <!-- home start -->
-       <div class="homeBanner">
-        <div class="left">
-            <img src="gimgg.png" alt="" class="pfp">
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home">
+        <div class="home-content">
+            <div class="home-left">
+                <img src="gimgg.png" alt="Profile Picture" class="pfp">
+            </div>
+            <div class="home-right">
+                <h3>Hi there,</h3>
+                <h1>I'm Gaurav</h1>
+                <p>Computer Engineering Graduate</p>
+                <p style="font-size: 1.2rem; margin-top: 15px;">Passionate about Programming, Networking & Cybersecurity</p>
+                <div class="home-buttons">
+                    <a href="https://github.com/gauravshimpi9371" target="_blank" class="github-link">
+                        <i class="bi bi-github"></i> GitHub
+                    </a>
+                    <a href="#contact" class="contact-link">Get In Touch</a>
+                </div>
+            </div>
         </div>
-        <div class="right">
-            <h3>Hi there,</h3>
-            <h1>Gaurav here</h1>
-            <p>i am joseph, what u wanna do</p>
-        </div>
-       </div>
     </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <div class="about-container">
+            <h1>About Me</h1>
+            <p class="about-intro">
+                I'm a Computer Engineering graduate with a solid foundation in programming, networking, and cybersecurity. 
+                I enjoy exploring how systems work behind the scenes—whether it's optimizing code, strengthening network security, 
+                or developing efficient solutions. I've worked with technologies like C, Java, Python, MySQL, HTML, and CSS, 
+                and I'm always learning new tools to stay ahead in tech. My goal is to build a career that combines my technical 
+                skills with problem-solving and innovation.
+            </p>
+            
+            <h2><i class="bi bi-mortarboard-fill"></i> Education</h2>
+            <div class="education-item">
+                <h3>Bachelor of Engineering - Computer Engineering</h3>
+                <p><strong>University/College Name</strong></p>
+                <p>2020 - 2024</p>
+                <p>Focused on programming fundamentals, data structures, algorithms, networking protocols, and cybersecurity principles. 
+                Developed strong analytical and problem-solving skills through various projects and coursework.</p>
+            </div>
+            
+            <h2><i class="bi bi-code-square"></i> Technical Skills</h2>
+            <div class="tech-stack">
+                <div class="tech-badge">C</div>
+                <div class="tech-badge">Java</div>
+                <div class="tech-badge">Python</div>
+                <div class="tech-badge">MySQL</div>
+                <div class="tech-badge">HTML5</div>
+                <div class="tech-badge">CSS3</div>
+                <div class="tech-badge">JavaScript</div>
+                <div class="tech-badge">React</div>
+                <div class="tech-badge">Networking</div>
+                <div class="tech-badge">Cybersecurity</div>
+            </div>
+            
+            <h2><i class="bi bi-star-fill"></i> Areas of Interest</h2>
+            <div class="interests-list">
+                <div class="interest-item">
+                    <i class="bi bi-cpu"></i>
+                    <span>System Optimization</span>
+                </div>
+                <div class="interest-item">
+                    <i class="bi bi-shield-check"></i>
+                    <span>Network Security</span>
+                </div>
+                <div class="interest-item">
+                    <i class="bi bi-code-slash"></i>
+                    <span>Web Development</span>
+                </div>
+                <div class="interest-item">
+                    <i class="bi bi-puzzle"></i>
+                    <span>Problem Solving</span>
+                </div>
+                <div class="interest-item">
+                    <i class="bi bi-graph-up"></i>
+                    <span>Algorithm Design</span>
+                </div>
+                <div class="interest-item">
+                    <i class="bi bi-book"></i>
+                    <span>Continuous Learning</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS SECTION -->
+    <section id="skills">
+        <div class="skills-container">
+            <h1>My Technical Skills</h1>
+            
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h2><i class="bi bi-code-slash"></i> Programming</h2>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Python</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Java</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>C</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>JavaScript</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Web Development -->
+                <div class="skill-category">
+                    <h2><i class="bi bi-laptop"></i> Web Development</h2>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>HTML5</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>CSS3</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>React</span>
+                            <span>65%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 65%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Responsive Design</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Database -->
+                <div class="skill-category">
+                    <h2><i class="bi bi-database"></i> Database</h2>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>MySQL</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>SQL Queries</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Database Design</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Data Modeling</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Networking & Security -->
+                <div class="skill-category">
+                    <h2><i class="bi bi-shield-check"></i> Security & Network</h2>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Networking Fundamentals</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Cybersecurity Basics</span>
+                            <span>75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>System Security</span>
+                            <span>70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 70%"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Network Configuration</span>
+                            <span>72%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 72%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services">
+        <div class="services-container">
+            <h1>Services I Offer</h1>
+            <p>Leveraging technical expertise to deliver quality solutions</p>
+            
+            <div class="services-grid">
+                <!-- Web Development -->
+                <div class="service-card">
+                    <i class="bi bi-browser-chrome"></i>
+                    <h3>Web Development</h3>
+                    <p>Creating responsive and modern websites using the latest web technologies.</p>
+                    <ul>
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript & React</li>
+                        <li>Responsive Design</li>
+                        <li>Performance Optimization</li>
+                    </ul>
+                </div>
+                
+                <!-- Programming Solutions -->
+                <div class="service-card">
+                    <i class="bi bi-code-square"></i>
+                    <h3>Programming Solutions</h3>
+                    <p>Developing efficient and scalable applications tailored to your needs.</p>
+                    <ul>
+                        <li>Python Development</li>
+                        <li>Java Applications</li>
+                        <li>Algorithm Design</li>
+                        <li>Code Optimization</li>
+                    </ul>
+                </div>
+                
+                <!-- Database Management -->
+                <div class="service-card">
+                    <i class="bi bi-database-fill"></i>
+                    <h3>Database Management</h3>
+                    <p>Designing and managing robust database systems for your applications.</p>
+                    <ul>
+                        <li>MySQL Database Design</li>
+                        <li>Query Optimization</li>
+                        <li>Data Modeling</li>
+                        <li>Database Administration</li>
+                    </ul>
+                </div>
+                
+                <!-- Network Solutions -->
+                <div class="service-card">
+                    <i class="bi bi-diagram-3-fill"></i>
+                    <h3>Network Solutions</h3>
+                    <p>Implementing secure and efficient network infrastructures.</p>
+                    <ul>
+                        <li>Network Configuration</li>
+                        <li>Troubleshooting</li>
+                        <li>Network Security</li>
+                        <li>Performance Monitoring</li>
+                    </ul>
+                </div>
+                
+                <!-- Cybersecurity -->
+                <div class="service-card">
+                    <i class="bi bi-shield-lock-fill"></i>
+                    <h3>Cybersecurity</h3>
+                    <p>Protecting systems and data with comprehensive security measures.</p>
+                    <ul>
+                        <li>Security Audits</li>
+                        <li>Vulnerability Assessment</li>
+                        <li>Security Best Practices</li>
+                        <li>Risk Analysis</li>
+                    </ul>
+                </div>
+                
+                <!-- Technical Consulting -->
+                <div class="service-card">
+                    <i class="bi bi-lightbulb-fill"></i>
+                    <h3>Technical Consulting</h3>
+                    <p>Providing expert guidance on technology decisions and implementations.</p>
+                    <ul>
+                        <li>Technology Strategy</li>
+                        <li>System Architecture</li>
+                        <li>Problem Solving</li>
+                        <li>Best Practices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact">
+        <div class="contact-container">
+            <h1>Get In Touch</h1>
+            <p>Have a project in mind? Let's work together!</p>
+            
+            <div class="contact-content">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <h2><i class="bi bi-person-lines-fill"></i> Contact Info</h2>
+                    
+                    <div class="info-item">
+                        <i class="bi bi-geo-alt-fill"></i>
+                        <div class="info-content">
+                            <strong>Location</strong>
+                            <span>Bengaluru, Karnataka, India</span>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="bi bi-envelope-fill"></i>
+                        <div class="info-content">
+                            <strong>Email</strong>
+                            <a href="mailto:g.y.shimpi9371@gmail.com">g.y.shimpi9371@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <i class="bi bi-telephone-fill"></i>
+                        <div class="info-content">
+                            <strong>Phone</strong>
+                            <a href="tel:+917249892323">+91 72498 92323</a>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://github.com/gauravshimpi9371" target="_blank" title="GitHub">
+                            <i class="bi bi-github"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/gauravshimpi9371" target="_blank" title="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                        </a>
+                        <!-- <a href="https://twitter.com" target="_blank" title="Twitter">
+                            <i class="bi bi-twitter"></i>
+                        </a>
+                        <a href="https://instagram.com" target="_blank" title="Instagram">
+                            <i class="bi bi-instagram"></i>
+                        </a> -->
+                    </div>
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h2>Send Message</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" placeholder="Tell me about your project..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            
+            alert(`Thank you, ${name}! Your message has been sent. I'll get back to you at ${email} soon.`);
+            
+            this.reset();
+        });
+    </script>
 </body>
 </html>
